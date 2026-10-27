@@ -57,16 +57,16 @@ here as a routine editorial move rather than something requiring a vote
 (see [GOVERNANCE.md's Subprojects section](../GOVERNANCE.md#individual-subproject-governance)).
 
 Which changes to these files need a governance vote and which are routine
-editorial work is defined in
-[GOVERNANCE.md's Subprojects section](../GOVERNANCE.md#individual-subproject-governance), not
-restated here. Each `subprojects/*.md` file, other than this index, is scoped in
+editorial work is defined in [GOVERNANCE.md's Subprojects
+section](../GOVERNANCE.md#individual-subproject-governance), not restated
+here. Each `subprojects/*.md` file, other than this index, is scoped in
 `CODEOWNERS` to its own subproject's maintainer committee team (see
-[CODEOWNERS](../CODEOWNERS)), so that a subproject can eventually update
-its own component listing without needing sign-off from the others. Each
-of those lines also carries `@cloudnative-pg/governance-owners`, this
-repo's own owners team, so review routing works while all four committees
-still hold the same five people. This index itself stays on the `@cloudnative-pg/governance-owners`
-fallback permanently, since it isn't owned by any single subproject.
+[CODEOWNERS](../CODEOWNERS)), so that a subproject can eventually update its
+own component listing without needing sign-off from the others. Each of those
+lines also carries `@cloudnative-pg/governance-owners`, this repo's own owners
+team, so review routing never depends on a single committee. This index itself
+stays on the `@cloudnative-pg/governance-owners` fallback permanently, since
+it isn't owned by any single subproject.
 
 ## GitHub Teams
 
@@ -93,10 +93,10 @@ a subproject rolls out.
 
 The `Maintain` grant is not listed repository by repository: `cnpg-infra`'s
 `org-policy.yaml` sets `subproject_committee_permission: maintain`, and each
-repository's `subproject` field in `repo-tiers.yaml` names the committee
-team that receives it, so a repository is covered the day it is classified.
-The org-control repositories have no subproject and grant no committee team
-anything.
+repository's `subproject` field in `repo-tiers.yaml` names the committee team
+that receives it, so a repository is covered the day it is classified. The
+org-control repositories have no subproject, so this grant doesn't reach them;
+the `Write` on this repository noted above is separate.
 
 Team membership must mirror the rosters in MAINTAINERS.md; when a roster
 changes, that change is made in `cnpg-infra`'s config and applied from
@@ -124,11 +124,11 @@ owners see who's on which team.
 
 Slack channel names are the corresponding GitHub team name above, prefixed
 with `cloudnativepg-` (e.g. `core-maintainers` the team,
-`cloudnativepg-core-maintainers` the channel), so a GitHub team and its
-Slack channel map onto each other without guessing. The two delegated teams
-are the exception, named after the body as it appears in
-[MAINTAINERS.md](../MAINTAINERS.md): the Infrastructure Team's GitHub team
-is the less descriptive `admins`, and the Security Response Team has none.
+`cloudnativepg-core-maintainers` the channel), so a GitHub team and its Slack
+channel map onto each other without guessing. The two delegated teams are the
+exception, named after the body as it appears in
+[MAINTAINERS.md](../MAINTAINERS.md): the Infrastructure Team's GitHub team is
+the less descriptive `admins`, and the Security Response Team has none.
 
 | Channel | Maps to |
 | :---- | :---- |

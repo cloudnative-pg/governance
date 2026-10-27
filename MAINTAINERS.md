@@ -21,32 +21,24 @@ email addresses for security purposes are recorded in
 Every subproject has a committee, of at least three members (see
 [GOVERNANCE.md's Changes in subproject maintainer committee
 membership](GOVERNANCE.md#changes-in-subproject-maintainer-committee-membership)).
-All four were seeded with the same five people, the CloudNativePG
-Maintainers as they stood before this restructuring, because that is who
-held the authority being divided up. The initial membership of all four
-was ratified in
+All four were seeded with the same five people, the CloudNativePG Maintainers
+as they stood before this restructuring, because that is who held the
+authority being divided up. The initial membership of all four was ratified in
 [#100](https://github.com/cloudnative-pg/governance/issues/100): Core and
 Extensibility kept that seed, while Supply Chain and Community, Docs &
-Ecosystem were opened to the Component Owners listed below. Each
-committee is self-selecting from the established Component Owners of its
-own subproject's repositories, and Core and Extensibility are expected to
-diverge as those people are promoted into them. One change
-still to come: actually seating the Steering Committee's target composition,
-now defined in GOVERNANCE.md (each subproject committee selecting its
-representative, and electing the Community Representative seats).
+Ecosystem were opened to the Component Owners listed below. Each committee is
+self-selecting from the established Component Owners of its own subproject's
+repositories, and Core and Extensibility are expected to diverge as those
+people are promoted into them.
 
 ## Steering Committee
 
-[GOVERNANCE.md's Steering Committee section](GOVERNANCE.md#steering-committee)
-now defines the Committee's target composition: one seat selected by
-each subproject's maintainer committee, plus 1 to 3 elected Community
-Representatives (5 to 7 seats today), capped at 2 seats per organization. That mechanism isn't
-seated yet; until the
-initial Steering Committee is seated, the roster below is the group of
-CloudNativePG Maintainers, carried forward unchanged from before this
-restructuring. Once the Committee is seated, this table also records each
-seat's term start and end dates, which fall on anniversaries of the date it
-was first seated:
+The composition defined in [GOVERNANCE.md's Steering Committee
+section](GOVERNANCE.md#steering-committee) is not seated yet. Until it is (see
+[BOOTSTRAP.md](BOOTSTRAP.md)), the Committee is the group of existing
+CloudNativePG Maintainers below. Once it is, this table records the holder of
+each seat, the date the Committee was first seated, and each seat's term start
+and end dates:
 
 | Last Name | First Name | Handle | Organization |
 | --- | --- | --- | --- |
@@ -74,12 +66,12 @@ even though their membership may overlap. It's the existing
 
 ## Security Response Team
 
-Per [GOVERNANCE.md's Security Response Team section](GOVERNANCE.md#security-response-team),
-this is the group that triages what arrives at the intake address and
-routes it. It is a separate roster from the Steering Committee, carried
-over unchanged from the existing Maintainers who held this role before the
-restructuring, and it does not change when the Steering Committee is
-seated:
+Per [GOVERNANCE.md's Security Response Team
+section](GOVERNANCE.md#security-response-team), this is the group that triages
+what arrives at the intake address and routes it. It is a separate roster from
+the Steering Committee, carried over unchanged from the existing Maintainers
+who held this role before the restructuring, and it does not change when the
+Steering Committee is seated:
 
 | Last Name | First Name | Handle | Organization |
 | --- | --- | --- | --- |
@@ -155,18 +147,16 @@ itself. The org-control repositories, enumerated in
 outside this file entirely: they are administered directly by the Steering
 Committee, not by a subproject maintainer committee.
 
-Every Organization cell above states the employer on that person's
-registered Linux Foundation ID (LFID). Everyone listed holds one;
-`.project`'s `maintainers.yaml` does not record employers yet, which is a
-follow-up rather than a blocker to ratifying this roster. A change of
-employer is updated here within 30 days, per
-[CONTRIBUTOR_LADDER.md's Recording a Role Change](CONTRIBUTOR_LADDER.md#recording-a-role-change);
-"Independent" is written out in full for someone with no employer tied to
-their contribution, so an empty cell always means missing data rather
-than no affiliation. This is the same LFID record that the Steering seat
-cap and org-balanced voting depend on; see
-[GOVERNANCE.md's Determining Organizational Affiliation section](GOVERNANCE.md#determining-organizational-affiliation)
-for why it must stay current.
+Every Organization cell above states the employer on that person's registered
+Linux Foundation ID (LFID). Everyone listed holds one. A change of employer is
+updated here within 30 days, per [CONTRIBUTOR_LADDER.md's Recording a Role
+Change](CONTRIBUTOR_LADDER.md#recording-a-role-change); "Independent" is
+written out in full for someone with no employer tied to their contribution,
+so an empty cell always means missing data rather than no affiliation. This is
+the same LFID record that the Steering seat cap and org-balanced voting depend
+on; see [GOVERNANCE.md's Determining Organizational Affiliation
+section](GOVERNANCE.md#determining-organizational-affiliation) for why it must
+stay current.
 
 ## Emeritus Maintainers
 

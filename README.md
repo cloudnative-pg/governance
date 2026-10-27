@@ -7,6 +7,7 @@ project:
 
 - [Code of Conduct](./CODE_OF_CONDUCT.md)
 - [Governance Policy](./GOVERNANCE.md)
+- [Bootstrapping the Steering Committee](./BOOTSTRAP.md)
 - [Contributing guidelines](./CONTRIBUTING.md)
 - [AI Policy](./AI_POLICY.md)
 - [List of Maintainers](./MAINTAINERS.md)

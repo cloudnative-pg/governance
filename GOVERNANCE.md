@@ -6,6 +6,35 @@
 
 This document defines governance policies for the CloudNativePG project.
 
+## At a Glance
+
+CloudNativePG is run by the people who contribute to it. These rules are
+designed so that no single company can control it, however many contributors
+it employs.
+
+- **Subproject maintainer committees** make the technical decisions, each for
+  its own group of repositories.
+- **The Steering Committee** looks after the project as a whole. No
+  organization may hold more than 2 of its seats.
+- **Everyday decisions need no vote.** A proposal goes ahead if nobody with a
+  say in it objects.
+
+| I want to... | Where to look |
+| :---- | :---- |
+| Contribute, or take on more responsibility | [CONTRIBUTING.md](CONTRIBUTING.md), [CONTRIBUTOR_LADDER.md](CONTRIBUTOR_LADDER.md) |
+| Know who is in charge today | [MAINTAINERS.md](MAINTAINERS.md) |
+| Find out which subproject a repository belongs to | [subprojects/](subprojects/README.md) |
+| Report a security issue | [Security Response](#security-response) |
+| Report a Code of Conduct violation | [Code of Conduct](#code-of-conduct) |
+| Propose a new repository | [Proposing a New Component](#proposing-a-new-component) |
+| Stand or vote in a Steering election | [Community Representative Election Process](#community-representative-election-process) |
+| Know who decides what, and how | [Voting](#voting) |
+| Change these rules | [Amendments](#amendments) |
+
+Two words have a precise meaning here. A **component** is one repository. An
+**organization** is the employer a person works for, unless the text says
+"GitHub organization" or "CNPG Organization Member".
+
 ## Our Mission
 
 *"Run PostgreSQL, the Kubernetes way."*
@@ -68,15 +97,14 @@ CloudNativePG separates **governance authority** from **technical authority**:
 
 - The **Steering Committee** owns project-wide governance: vision, the CNCF
   interface, adding/removing subprojects, subproject maintainer committee
-  oversight, security response coordination, and changes to this document.
-  It has one seat per subproject plus 1 to 3 Community Representative seats
-  (5 to 7 with four subprojects), capped at **2 per organization**, the mechanism that
-  keeps governance authority from concentrating in one company (see
+  oversight, security response coordination, and changes to this document. It
+  has one seat per subproject plus 1 to 3 Community Representative seats (5 to
+  7 with four subprojects), capped at **2 per organization**, the mechanism
+  that keeps governance authority from concentrating in one company (see
   [Organizational Cap Enforcement](#organizational-cap-enforcement)). Its
-  foundational decisions are org-balanced; its day-to-day business,
-  including acting as backstop for a subproject maintainer committee, is
-  decided like any committee's, per person. See [Voting](#voting) for the
-  full split.
+  foundational decisions are org-balanced; its day-to-day business, including
+  acting as backstop for a subproject maintainer committee, is decided like
+  any committee's, per person. See [Voting](#voting) for the full split.
 - **Subproject Maintainer Committees** own technical authority within their
   subproject: code review, merge, release, and day-to-day decisions by lazy
   consensus. Technical decisions stay per-person, regardless of
@@ -165,12 +193,12 @@ vote, is a separate, higher tier built out of established Component
 Owners; see [CONTRIBUTOR_LADDER.md](CONTRIBUTOR_LADDER.md) for the full
 progression.
 
-> **Example:** Ana, Ben, and Cleo are Component Owners of `docs`. Ana and
-> Cleo are also on the Community, Docs & Ecosystem Maintainer Committee,
-> which gives them (not Ben) authority across every component in that
-> subproject and a say in selecting its Steering representative. See
-> [CONTRIBUTOR_LADDER.md's worked example](CONTRIBUTOR_LADDER.md#worked-example)
-> for the full walk-through.
+> **Example:** Ana, Ben, and Cleo are Component Owners of `docs`. Ana and Cleo
+> are also on the Community, Docs & Ecosystem Maintainer Committee, which
+> gives them (not Ben) authority across every component in that subproject and
+> a say in selecting its Steering representative. See [CONTRIBUTOR_LADDER.md's
+> worked example](CONTRIBUTOR_LADDER.md#worked-example) for the full
+> walk-through.
 
 Five repositories sit outside any subproject, administered directly by the
 Steering Committee:
@@ -296,7 +324,7 @@ Each subproject has its own maintainer committee, responsible for:
 - Making final decisions on subproject changes that involve controversial
   trade-offs
 - Responding to security reports within the subproject's scope, escalating to
-  the Steering Committee as needed
+  the [Security Response Team](#security-response-team) as needed
 - Supporting the Code of Conduct within the subproject and referring
   violations to the addresses in [Code of Conduct](#code-of-conduct),
   rather than handling them within the committee
@@ -383,62 +411,53 @@ committee is formalized, are operational detail kept in
 ## Steering Committee
 
 The Steering Committee holds project-wide governance authority. **No single
-organization may hold more than 2 of its seats**: that cap is the
-central structural safeguard of this entire committee, not a footnote (see
-[Organizational Cap Enforcement](#organizational-cap-enforcement) for exactly
-how it's enforced at election, at selection, and after the fact). The
+organization may hold more than 2 of its seats**, regardless of how many of
+its employees serve across subproject maintainer committees (see
+[Organizational Cap Enforcement](#organizational-cap-enforcement)). The
 Committee does not replace the technical authority of subproject maintainer
 committees; it exists to ensure that authority over vision, CNCF relations,
 and cross-project decisions is not concentrated in a single organization.
 
-**Structure:** one seat per subproject plus 1 to 3 Community Representative
-seats, so 5 to 7 seats with today's four subprojects. No single
-organization may hold more than 2 seats,
-regardless of how many of its employees serve across subproject maintainer
-committees. Every seat serves a 2-year term, staggered. Terms run from one
-anniversary of the date the Committee was first seated to another: the
-initial terms start on that date, and every later term starts on an
-anniversary. A member whose term has ended continues until their successor
-takes office, so an election that runs late never leaves a seat empty. A
-committee may
-replace its representative before the term ends, and may select the same
-person again at the end of it (see
-[Changes in Steering Committee composition](#changes-in-steering-committee-composition)).
-A mid-term replacement serves out the remainder of the term. See
-[Bootstrap Composition](#bootstrap-composition) for how the Committee is
-first seated and how the stagger gets started.
+**Composition:** 5 to 7 seats with today's four subprojects.
+
+- **Subproject seats:** one per subproject, held by a member of that
+  subproject's maintainer committee and selected by that committee.
+- **Community Representative seats:** one to three, elected by all [CNPG
+  Organization Members](CONTRIBUTOR_LADDER.md#cnpg-organization-member).
+  Steering may change the number before nominations open for any annual
+  election. A decrease takes effect only as terms end, and a seat that is
+  dropped ends with its term.
+
+Adding a subproject adds its seat; removing one ends its seat. Neither changes
+the number of Community Representative seats.
+
+**Terms:** every seat has a 2-year term, staggered so that some come up each
+year. Terms start and end on anniversaries of the date the Committee was first
+seated. Where a new subproject's seat is first filled between anniversaries,
+its first term ends on the first anniversary at least one year later. A member
+whose term has ended continues until their successor takes office, unless the
+seat itself has ended. There is no limit on consecutive terms. A person holds
+at most one seat.
+
+**Vacancies:** a vacant seat does not stop the Committee from acting.
+Per-person votes are measured against the members in office, and org-balanced
+votes as described in [Organization-level
+decisions](#organization-level-decisions).
+
+**The first Committee** is formed under [BOOTSTRAP.md](BOOTSTRAP.md), which
+also sets its first terms, its number of Community Representatives, and the
+voting rules that apply until it is seated.
 
 Members are expected to represent CloudNativePG as a whole rather than
 their own subproject or employer, and to deal with other participants
 professionally and in keeping with the Code of Conduct.
 
-**Composition:**
-
-- One representative selected by each subproject's maintainer committee (see
-  [Individual Subproject Governance](#individual-subproject-governance))
-- One to three Community Representatives, as decided by Steering (see
-  below), elected by all
-  [CNPG Organization Members](CONTRIBUTOR_LADDER.md#cnpg-organization-member)
-  across all subprojects, except that the first two are selected at bootstrap (see
-  [Bootstrap Composition](#bootstrap-composition)). A subproject seat that
-  falls back to an election (see
-  [Organizational Cap Enforcement](#organizational-cap-enforcement)) is an
-  exception and does not count toward the three.
-
-The Committee therefore has between one seat more than it has subprojects
-and three more: 5 to 7 seats today, with four subprojects. A newly added
-subproject's seat is added immediately; it does not displace a Community
-Representative seat. The Committee has two Community Representative seats at
-bootstrap and three from the first annual election. Before each later annual
-election Steering may change how many it will have from then on, between one
-and three. A decrease takes effect as seats come up for election, and nobody
-is removed mid-term.
-
 ### Steering Committee Duties
 
 **The Steering Committee owns:**
 
-- **Foundational** (org-balanced, see [Organization-level decisions](#organization-level-decisions)):
+- **Foundational** (org-balanced, see [Organization-level
+  decisions](#organization-level-decisions)):
   - Curating and proposing changes to this document, ratified by the Steering
     Committee itself
   - Ownership of [CONTRIBUTOR_LADDER.md](CONTRIBUTOR_LADDER.md): the ladder's
@@ -447,6 +466,8 @@ is removed mid-term.
     per repository or per committee, by the bodies the ladder names
   - Reviewing and deciding on new subprojects to add; removing subprojects
     that have become inactive
+  - Setting the number of Community Representative seats, and removing a
+    Community Representative
 - **Standard duties** (day-to-day, per person, see [Voting](#voting)):
   - Project vision and strategic direction
   - The CNCF interface: due diligence responses, public comment, foundation
@@ -492,174 +513,145 @@ maintainer committees for:
 
 #### Changes in Steering Committee composition
 
-A subproject maintainer committee may replace its Steering representative at
-any time by simple majority of that committee, per person (the committee's
-own vote is not org-balanced), from among its own members. The person it
-selects still counts toward the
-[organizational cap](#organizational-cap-enforcement). A representative who
-leaves the committee leaves the seat, which that committee then refills for
-the rest of the term.
-Community Representative seats are filled by annual election, one vote per
-organization among all
-[CNPG Organization Members](CONTRIBUTOR_LADDER.md#cnpg-organization-member)
-across subprojects (see [Voting](#voting)); the nomination, election, and
-vacancy mechanics are set out below.
+**Selecting a subproject representative.** Each subproject maintainer
+committee selects its representative from among its own members, by simple
+majority, per person, in a public issue in this repository. It does so before
+nominations open for the annual election that precedes the end of the term, so
+that the election knows how many seats each organization already holds. A
+committee in caretaker mode still makes this selection itself, with whatever
+members it has; Steering never makes it on a committee's behalf.
 
-#### Bootstrap Composition
+**Replacing a representative.** A committee may replace its representative at
+any time by the same vote. A representative who leaves the committee leaves
+the seat. In both cases the replacement serves the rest of the term.
 
-The first Steering Committee is seated without an election, because no
-electorate or Steering Committee exists yet to run one. Exceptionally, the
-current Steering Committee, the existing (pre-restructuring) CloudNativePG
-Maintainers, selects its six initial members by simple majority, per
-person, in a public issue in this repository, and does its best to make
-the result vendor-neutral. Each of the four subprojects gets one seat, held
-by a member of that subproject's maintainer committee: for Core and
-Extensibility, two of the existing Maintainers, for continuity; for Supply
-Chain and Community, Docs & Ecosystem, a member of the respective
-committee. The other two seats go to Community Representatives, chosen
-from CNPG Organization Members who have been contributing to the project. The
-[Organizational Cap Enforcement](#organizational-cap-enforcement) rules
-apply to the selection as a whole. The Committee is seated, and holds its
-first meeting with published minutes, within 90 days of this section being
-ratified.
+**Stepping down.** A member may step down at any time by saying so in a public
+issue in this repository, with the date it takes effect. The seat is vacant
+from that date, and whoever fills it serves the rest of the term.
 
-Whoever holds a seat at bootstrap serves the normal 2-year term unless they
-are one of the existing Maintainers, in which case they serve an initial
-1-year term and then step down. They may be selected again by the same subproject like
-anyone else. That scheduled step-down is not a vacancy, so the vacancy
-rule below does not apply to it; the seat is then filled through the
-normal process for its type (a fresh subproject selection, or the next
-Community Representative election), with no reservation for or against any
-particular affiliation. The two continuity seats are fixed in advance,
-and nothing beyond them is reserved for an existing Maintainer.
-
-A 3rd Community Representative seat opens at the first annual election, the
-one that ends on the first anniversary of seating, for a normal 2-year term (see
-[Community Representative Election Process](#community-representative-election-process)
-below). The two initial Community Representative seats come up at the end
-of their 2 years, so the elected seats are staggered. This selection by the
-current Steering Committee is a one-time transition rule: it ends once
-those two seats are first elected.
-
-After that, the seats open each cycle are whichever Community
-Representative seats reach the end of their term that year, plus any seat
-Steering has decided to add (see [Steering Committee](#steering-committee)).
+**Removing a Community Representative.** Steering may remove a Community
+Representative by ⅔ majority, one vote per organization, for a Code of Conduct
+violation or for failing to carry out the role. If they have been
+[inactive](CONTRIBUTOR_LADDER.md#inactivity) and do not respond within 30 days
+of a public notice, a simple majority, one vote per organization, is enough.
+The member under review abstains. The vacancy is filled as described in
+[Community Representative Election
+Process](#community-representative-election-process).
 
 #### Community Representative Election Process
 
-Each organization casts one ranked ballot, reflecting the internally
-coordinated preference of its own
-[CNPG Organization Members](CONTRIBUTOR_LADDER.md#cnpg-organization-member);
-unaffiliated individuals each cast their own ranked ballot, consistent with
-the org-balanced mechanism this decision already uses (see
-[Organization-level decisions](#organization-level-decisions)). An
-organization whose members cannot agree on a ballot casts none.
+An election is held each year in which at least one Community Representative
+seat is due to be filled.
 
-Once a year, the outgoing Steering Committee appoints two or three
-**Election Officers** to run the election: CNPG Organization Members in
-good standing, not themselves candidates, drawn from more than one
-organization. Officers maintain the eligible-voter list, publish
-announcements, and conduct the vote.
-
-- **Nomination:** about 60 days before each anniversary of seating, the
-  outgoing Steering Committee opens a public GitHub Discussion in the
-  [governance repository](https://github.com/cloudnative-pg/governance),
-  which starts the annual election window, open to every CNPG
-  Organization Member across every subproject, stating how many Community
-  Representative seats (one to three, see
-  [Bootstrap Composition](#bootstrap-composition) above) are open for
-  that cycle. Any CNPG Organization
-  Member may nominate up to two candidates there, including themselves. A
-  candidate does not need to be a CNPG Organization Member to be
-  nominated, but must accept the nomination and be endorsed by CNPG
-  Organization Members from two different organizations, in the same
-  discussion, before appearing on the ballot.
-- **Election:** seats are filled by ranked-choice voting (a Condorcet or
-  instant-runoff method, run on an open ranked-choice tool such as
-  [CIVS](https://civs1.civs.us/)), one ballot per eligible voter as defined
-  above. The top vote-getters, up to the number of open seats, are elected,
-  subject to [organizational cap enforcement](#organizational-cap-enforcement)
-  below.
-- **Vacancy:** a seat vacated mid-term goes to the next-highest-ranked
-  candidate from that seat's original election. If no candidate remains, a
-  special election is called using the same electorate as the original
-  election; eligibility isn't redetermined. The winner serves out the
-  remainder of the vacated term. A seat that was selected at bootstrap has
-  no original election, so its vacancy goes straight to a special election.
+- **Election Officers:** before nominations open, Steering appoints two or
+  three CNPG Organization Members from more than one organization to run the
+  election. An Officer cannot be a candidate. Officers maintain the voter
+  list, publish announcements, and conduct the vote. They serve until the next
+  Officers are appointed, and also run any special election in that time.
+- **Electorate:** everyone who is a CNPG Organization Member, with an LFID as
+  described in [Determining Organizational
+  Affiliation](#determining-organizational-affiliation), on the day
+  nominations open.
+- **Nomination:** at least 60 days before the anniversary, Steering opens a
+  public GitHub Discussion in the [governance
+  repository](https://github.com/cloudnative-pg/governance) stating how many
+  seats are open. Any CNPG Organization Member may nominate up to two
+  candidates there, including themselves. Nominations close 30 days before the
+  anniversary.
+- **Candidates:** a candidate does not need to be a CNPG Organization Member.
+  Before nominations close, they must accept the nomination, have an LFID as
+  above, and be endorsed in the Discussion by CNPG Organization Members, other
+  than the candidate, from two different organizations. A nominator may also
+  endorse, and an unaffiliated endorser counts as one organization. There are
+  no other requirements.
+- **Ballots:** each organization casts one ranked ballot. Its members in the
+  electorate agree among themselves how to produce it and send it to the
+  Election Officers; unanimity is not required. An organization that sends
+  none, or sends conflicting ballots and does not settle on one before voting
+  closes, casts none. Unaffiliated individuals each cast their own.
+- **Voting:** open for 14 days, closing at least 14 days before the
+  anniversary. Ballots are counted by the Condorcet method with Schulze
+  completion, on an open ranked-choice tool such as
+  [CIVS](https://civs1.civs.us/). The highest-ranked candidates fill the open
+  seats, subject to the [organizational cap](#organizational-cap-enforcement),
+  and take office on the anniversary. A tie is broken by a public draw run by
+  the Election Officers.
+- **Unfilled seats:** if there are fewer eligible candidates than open seats,
+  a special election is held for the rest. Outgoing holders continue in those
+  seats meanwhile; if there are more of them than unfilled seats, a public
+  draw decides who does.
+- **Vacancies:** a seat vacated mid-term goes to the next-highest-ranked
+  candidate of the election that filled it, if they accept and the cap
+  permits. Otherwise, or if the seat was not filled by an election, a special
+  election is held. Either way the new holder serves the rest of the term.
+- **Special elections:** follow the rules above, except that nominations open
+  within 30 days of the need arising and stay open for 14 days, voting opens
+  when they close, and the winner takes office when the result is posted. If
+  nominations for an annual election open within 90 days, the seat is added to
+  that election instead.
 
 <!-- Nomination/election/vacancy mechanics adapted from Crossplane's
      GOVERNANCE.md, a graduated CNCF project with a similar Steering model. -->
 
 #### Organizational Cap Enforcement
 
-No single organization may hold more than 2 Steering seats,
-counting committee-selected and elected seats together. The cap
-is enforced from the Steering Committee's very first appointment: the
-purpose of this restructuring is to end a single organization's implicit
-majority, so the cap cannot be allowed to lapse even temporarily at
-bootstrap.
+No single organization may hold more than 2 Steering seats, counting
+subproject and Community Representative seats together. The cap applies from
+the first appointment: the purpose of this structure is to end a single
+organization's implicit majority.
 
-- **At an election:** if the ranked results, together with the seats
-  already held, would seat more than 2 representatives from one
-  organization, the lowest-ranked candidate(s) from the over-represented
-  organization are skipped in favor of the next-highest-ranked candidate
-  from a different organization, repeated until the cap is satisfied.
-- **At a subproject selection:** if a subproject maintainer committee's
-  choice of representative would breach the cap, the committee selects a
-  different representative instead. A person holds at most one Steering seat,
-  so a member of two committees can be selected by only one of them.
-- **When a committee has no permissible choice:** if every member of a
-  committee would breach the cap or already holds another seat (for
-  example, a committee made up of one organization once that organization
-  is at the cap, an affiliation change, or a small non-overlapping pool),
-  the seat is not left vacant and is not filled by anyone the cap forbids.
-  It becomes a Community Representative seat for one 2-year term, filled at
-  the next election, or by a special election if one is not due, under the
-  same cap. The size of the Committee is unchanged. When that term ends, the committee selects again, and
-  the seat reverts to it if it now has a permissible choice.
-- **On an affiliation change after the fact** (an acquisition, a merger, or
-  a seat-holder changing employer): sufficient seat-holders from the
-  now-over-represented organization must resign until the cap is restored.
-  If the organization cannot agree who resigns, the question is decided by
-  a simple majority, per person, of the unaffected Steering Committee members.
-  A vacated
-  elected seat is refilled per the vacancy rule above; a vacated
-  committee-selected seat is refilled by that subproject's committee
-  selecting a new representative, or falls back as described above if it
-  has no permissible choice.
+- **At a subproject selection:** a committee cannot select someone who would
+  breach the cap, counting the seats that will be held when the new term
+  starts. If two committees' selections compete for an organization's last
+  available seat, the one decided first stands.
+- **At an election:** a candidate who would breach the cap is skipped in favor
+  of the next-highest-ranked candidate who would not.
+- **When a committee makes no permissible selection:** if every member of a
+  committee would breach the cap or already holds another seat, or if the
+  committee has not selected anyone within 60 days of the seat falling due
+  (its term ending, its holder leaving, or a new subproject's seat being
+  added), the seat is filled by an election under the rules above, open to any
+  eligible candidate. It does not count toward the one to three Community
+  Representative seats. The elected holder serves until the first anniversary
+  at least one year after taking office; the seat then returns to the
+  committee.
+- **On an affiliation change** (an acquisition, a merger, or a member changing
+  employer): if an organization now holds more than 2 seats, enough of its
+  members resign to restore the cap within 30 days of the change. If they have
+  not agreed who by then, the unaffected Steering members decide by simple
+  majority, per person. The vacated seats are filled in the usual way for
+  their type.
 
 #### Determining Organizational Affiliation
 
-The 2-per-organization Steering cap, org-balanced voting (see
-[Organization-level decisions](#organization-level-decisions)), and the
-affiliation-change rule just above all depend on knowing, reliably, which
-organization an individual actually belongs to. That determination
-is not self-reported: it is each individual's Linux Foundation ID (LFID),
-which every Maintainer, Component Owner, and Steering Committee member
-must hold and keep current with their correct, present employer. The LFID
-record lives in the [`.project`](https://github.com/cloudnative-pg/.project)
-repository's `maintainers.yaml`, the same record CNCF's own tooling reads;
-[MAINTAINERS.md](MAINTAINERS.md)'s Organization column is sourced from it,
-not entered independently, so the two are not two competing records to
-reconcile by hand. An LFID that lists the wrong company, or none at all,
-doesn't just miss a formality: it can silently understate an
-organization's real seat count and break the cap this section exists to
-enforce. Registering, or correcting, an LFID is therefore a precondition
-of holding a Steering seat or a Subproject Maintainer seat, or of casting
-an org-balanced vote as a [CNPG Organization Member](CONTRIBUTOR_LADDER.md#cnpg-organization-member),
-not paperwork to catch up on afterward.
+The cap and org-balanced voting both depend on knowing which organization a
+person belongs to. The reference is the current employer on that person's
+Linux Foundation ID (LFID) profile, with their GitHub account linked to it.
+Every Steering Committee member, Maintainer, and Component Owner must hold an
+LFID and keep it current.
 
-For these purposes a company and its subsidiaries, and any entities under
-common control with it, are one organization. Whether two entities are one
-organization (for example, how independent a subsidiary is) is decided by a
-simple majority, per person, of the unaffected Steering Committee members,
-as in the affiliation-change rule above.
+The public record is copied from the LFID profile:
+[MAINTAINERS.md](MAINTAINERS.md)'s Organization column for committee members,
+and [`cnpg-infra`](https://github.com/cloudnative-pg/cnpg-infra)'s
+`people.yaml` for Component Owners. If a record and the profile disagree, the
+profile is right and the record is corrected. A wrong or missing employer can
+hide a breach of the cap, so nobody takes a Steering or Maintainer seat, or
+takes part in an org-balanced vote, until theirs is recorded.
 
-> [!IMPORTANT]
-> **Open item:** `.project`'s `maintainers.yaml` only lists GitHub handles
-> today: no LFID or organization populated yet, which is why several
-> [MAINTAINERS.md](MAINTAINERS.md) Organization cells are blank. Tracked as
-> a follow-up, not a blocker to ratifying this mechanism.
+- **Related companies:** a company, its subsidiaries, and any entities under
+  common control are one organization. A dispute over whether two entities are
+  one organization is decided by the unaffected Steering members, by simple
+  majority, per person.
+- **Contractors and consultants** count with the organization that pays for
+  most of their project time.
+- **Unaffiliated individuals** are those whose profile lists no employer
+  because they have none, or lists "Independent". Each counts separately and
+  they never combine into one organization. Employees of the CNCF or the Linux
+  Foundation are treated the same way.
+- **A change of employer** is recorded within 30 days (see
+  [CONTRIBUTOR_LADDER.md's Keeping affiliation
+  current](CONTRIBUTOR_LADDER.md#keeping-affiliation-current)). It applies to
+  votes opened after it is recorded, never to one already open.
 
 ## Code of Conduct
 
@@ -688,29 +680,28 @@ Committee instead, whose decision the project applies. Steering does not
 review a report about one of its own members, and does not need to be told
 that a report has been made to the CNCF.
 
-**Where this is heading.** Handling reports inside Steering is workable
-while the project's leadership is small, but it is not the arrangement
-this project wants: the reviewer and the governing body should not be the
-same people. The target is a standing **Code of Conduct Committee**
-of 3 to 5 people, selected by Steering for diverse representation
-(employer, gender, race, background, and region) rather than project
-seniority, not limited to existing CloudNativePG contributors, with at
-least one member rotated out each year to avoid reviewer fatigue. Steering
-constitutes it and records the roster in
-[MAINTAINERS.md](MAINTAINERS.md); until that happens, this section
-describes what actually occurs.
+**Where this is heading.** Handling reports inside Steering is workable while
+the project's leadership is small, but it is not the arrangement this project
+wants: the reviewer and the governing body should not be the same people. The
+target is a standing **Code of Conduct Committee** of 3 to 5 people, selected
+by Steering for diverse representation (employer, gender, race, background,
+and region) rather than project seniority, not limited to existing
+CloudNativePG contributors, with at least one member rotated out each year to
+avoid reviewer fatigue. Steering constitutes it and records the roster in
+[MAINTAINERS.md](MAINTAINERS.md); until that happens, this section describes
+what actually occurs.
 
 ## Adding New Subprojects
 
-A Steering Committee member proposes a wholly new subproject (as opposed
-to a new component joining an existing one, see [Proposing a New
-Component](#proposing-a-new-component)), when a candidate doesn't fit any
-of the four existing groupings, typically Steering reorganizing existing
-components into a new grouping. Anyone may prompt that proposal without
-being on Steering themselves, either by asking for it directly or by
-opening a component proposal that turns out to fit no existing subproject
-(see [Proposing a New Component](#proposing-a-new-component)); only a
-Steering member can put it forward. The candidate should show:
+A Steering Committee member proposes a wholly new subproject (as opposed to a
+new component joining an existing one, see [Proposing a New
+Component](#proposing-a-new-component)), when a candidate doesn't fit any of
+the existing subprojects, typically Steering reorganizing existing components
+into a new grouping. Anyone may prompt that proposal without being on Steering
+themselves, either by asking for it directly or by opening a component
+proposal that turns out to fit no existing subproject (see [Proposing a New
+Component](#proposing-a-new-component)); only a Steering member can put it
+forward. The candidate should show:
 
 - A mission consistent with CloudNativePG's own;
 - Appropriate licensing and a compatible governance model, or willingness
@@ -718,50 +709,42 @@ Steering member can put it forward. The candidate should show:
 - Active development and a real user base;
 - Code and design quality in line with the rest of the project.
 
-Before applying, the candidate's own contributors hold an internal
-consensus vote to join CloudNativePG. Steering then decides by ⅔
-majority, one vote per organization (see
-[Organization-level decisions](#organization-level-decisions)), the same
-bar as amending this document, since each subproject holds its own
-Steering seat, added when it is accepted (see
-[Steering Committee](#steering-committee)). If accepted, Steering assigns
-one of its members to help the new subproject integrate (GitHub Teams,
-`CODEOWNERS`, its `subprojects/*.md` entry); as part of that integration,
-whoever holds rights to the candidate's code confirms they're in a
-position to license it under CloudNativePG's Apache License 2.0 and
-assign the relevant IP to the CloudNativePG organization under the CNCF,
-either because all contributors agree or because a proper DCO process
-governs the contribution.
+Before applying, the candidate's own contributors hold an internal consensus
+vote to join CloudNativePG. Steering then decides by ⅔ majority, one vote per
+organization (see [Organization-level
+decisions](#organization-level-decisions)), the same bar as amending this
+document, since each subproject holds its own Steering seat (see [Steering
+Committee](#steering-committee)). If accepted, Steering assigns one of its
+members to help the new subproject integrate (GitHub Teams, `CODEOWNERS`, its
+`subprojects/*.md` entry); as part of that integration, whoever holds rights
+to the candidate's code confirms the same licensing and trademark terms as for
+a new component (see [Proposing a New Component](#proposing-a-new-component)).
+The new subproject's first committee is formed under the caretaker rule in
+[Changes in subproject maintainer committee
+membership](#changes-in-subproject-maintainer-committee-membership), and its
+Steering seat is due from the day that committee reaches three members.
 
 ## Removing Subprojects
 
-Any Steering Committee member may propose retiring a subproject that has
-gone inactive, become unmaintainable, or asked to leave, decided by the
-same vote as adding one. Its components are reassigned to
-another subproject by that subproject's committee, or archived per
-[Proposing a New Component](#proposing-a-new-component) if none fits;
-CloudNativePG has no separate namespace to move an entire subproject into.
+Any Steering Committee member may propose retiring a subproject that has gone
+inactive, become unmaintainable, or asked to leave, decided by the same vote
+as adding one. Its Steering seat and its maintainer committee end when the
+removal takes effect. Its components are reassigned to another subproject by
+that subproject's committee, or archived per [Proposing a New
+Component](#proposing-a-new-component) if none fits; CloudNativePG has no
+separate namespace to move an entire subproject into.
 
 ## Amendments
 
-This document is amended by a ⅔ majority of the Steering Committee, one
-vote per organization (see
-[Organization-level decisions](#organization-level-decisions) for the full
-decision-type table, including [CONTRIBUTOR_LADDER.md](CONTRIBUTOR_LADDER.md)
-and subproject changes). An amendment is proposed as a pull request
-against this repository, and the vote is held on that pull request, so
-the diff under discussion is the proposal itself. The vote stays open for
-at least one week even if it would already pass, so an amendment is
-genuinely circulated for comment before it's adopted.
-
-> [!IMPORTANT]
-> **Transition note:** this change, which introduces org-balanced voting
-> itself, is ratified under the prior rule instead (⅔ majority, per
-> person, the same rule the Steering Committee has used since it was
-> formed from the existing group of Maintainers): Steering's composition
-> doesn't yet have the org cap this change introduces, so a per-org tally
-> isn't meaningful for ratifying it. Every later governance change follows
-> the org-balanced mechanism above.
+This document is amended by a ⅔ majority of the Steering Committee, one vote
+per organization (see [Organization-level
+decisions](#organization-level-decisions) for the full decision-type table,
+including [CONTRIBUTOR_LADDER.md](CONTRIBUTOR_LADDER.md) and subproject
+changes). An amendment is proposed as a pull request against this repository,
+and the vote is held on that pull request, so the diff under discussion is the
+proposal itself. The vote stays open for at least one week even if it would
+already pass, so an amendment is genuinely circulated for comment before it's
+adopted.
 
 Every change to this document is an amendment, including one that looks
 purely editorial: the vote opens on any pull request that touches it,
@@ -777,25 +760,22 @@ The project recognizes different levels of responsibility, forming a
 contributor ladder that rewards participation and commitment. The ladder
 itself (role definitions, requirements, and promotion/removal process) is
 documented in [CONTRIBUTOR_LADDER.md](CONTRIBUTOR_LADDER.md), owned by the
-Steering Committee (see [Voting](#voting)); this section covers only the
-two rungs below Subproject Maintainer.
-
-Three roles sit below Subproject Maintainer on the ladder: a Contributor
-adds value without a defined area of ownership, a Reviewer is trusted with
-review within one component, optionally of named paths, and a Component Owner owns an
-entire component. Their requirements, promotion process, and GitHub
-access are defined in [CONTRIBUTOR_LADDER.md](CONTRIBUTOR_LADDER.md), not
-here, to avoid keeping the same rules in two places. Component Owners are
-recorded in their own component's `COMPONENT_OWNERS.md`, and Contributors
-in that same repository's `CONTRIBUTORS.md`, rather than in
-[MAINTAINERS.md](MAINTAINERS.md), which lists the committees. Both files
-are generated from
-[`cnpg-infra`](https://github.com/cloudnative-pg/cnpg-infra), so a
-promotion is recorded once and lands wherever it applies. See
-[CONTRIBUTOR_LADDER.md's Component Owner section](CONTRIBUTOR_LADDER.md#component-owner)
-for what being named in `CODEOWNERS` does and doesn't mean, and the full
-promotion mechanism including the subproject committee's backstop role;
-not repeated here.
+Steering Committee (see [Voting](#voting)); this section only summarizes the
+three rungs below Subproject Maintainer: a Contributor adds value without a
+defined area of ownership, a Reviewer is trusted with review within one
+component, optionally of named paths, and a Component Owner owns an entire
+component. Their requirements, promotion process, and GitHub access are
+defined in [CONTRIBUTOR_LADDER.md](CONTRIBUTOR_LADDER.md), not here, to avoid
+keeping the same rules in two places. Component Owners are recorded in their
+own component's `COMPONENT_OWNERS.md`, and Contributors in that same
+repository's `CONTRIBUTORS.md`, rather than in
+[MAINTAINERS.md](MAINTAINERS.md), which lists the committees. Both files are
+generated from [`cnpg-infra`](https://github.com/cloudnative-pg/cnpg-infra),
+so a promotion is recorded once and lands wherever it applies. See
+[CONTRIBUTOR_LADDER.md's Component Owner
+section](CONTRIBUTOR_LADDER.md#component-owner) for what being named in
+`CODEOWNERS` does and doesn't mean, and the full promotion mechanism including
+the subproject committee's backstop role; not repeated here.
 
 ## Meetings
 
@@ -808,16 +788,15 @@ published for the community; each subproject maintainer committee holds
 regular subproject-wide discussions of its own (see
 [Subproject Maintainer Committees](#subproject-maintainer-committees)).
 
-Closed meetings are also held to discuss security reports or Code of
-Conduct violations, scheduled by any Maintainer on receipt of one. The
-Steering Committee and the maintainer committee of each affected
-subproject must be invited, rather than every committee in the project:
-a security report usually concerns one subproject, and its own
-maintainers are the people who can act on it. Anyone accused of a Code of
-Conduct violation is not invited. Other sensitive matters, such as removing a Maintainer, may
-also be handled in a closed meeting at the discretion of the Steering
-Committee or the relevant subproject committee; see [Voting](#voting) for the
-principle that governs this.
+Closed meetings are also held for two kinds of report. A security report is
+discussed by the Security Response Team with the Component Owners and
+maintainer committee of each affected subproject, and anyone else the team
+brings in for that report. A Code of Conduct report is discussed by the
+Steering Committee alone, as described in [Code of Conduct](#code-of-conduct).
+Other sensitive matters, such as removing a Maintainer, may also be handled in
+a closed meeting at the discretion of the Steering Committee or the relevant
+subproject committee; see [Voting](#voting) for the principle that governs
+this.
 
 ## CNCF Resources
 
@@ -835,46 +814,45 @@ CloudNativePG uses a hybrid, repository-first model, matching how CVEs are
 already handled in the `cloudnative-pg` repository today: a single intake
 point at [security@cloudnative-pg.io](mailto:security@cloudnative-pg.io),
 triaged by a named Security Response Team, then routed to that component's
-Component Owners to develop and validate the fix under embargo.
-Subproject maintainer committees own the fix and disclosure timeline for
-issues within their own scope; the Security Response Team and Steering
-Committee get directly involved only to coordinate across subprojects (for
-example, a vulnerability in a component one subproject owns that also
-affects a plugin or tool maintained by another subproject), to coordinate
-CNCF-level disclosure, or when a subproject can't resolve an issue on its
-own. Reporters only ever need to know the single intake address, not
-CloudNativePG's internal component structure.
+Component Owners to develop and validate the fix under embargo. Subproject
+maintainer committees own the fix and disclosure timeline for issues within
+their own scope; beyond triage, the Security Response Team gets directly
+involved only to coordinate across subprojects (for example, a vulnerability
+in a component one subproject owns that also affects a plugin or tool
+maintained by another subproject), to coordinate CNCF-level disclosure, or
+when a subproject can't resolve an issue on its own. Reporters only ever need
+to know the single intake address, not CloudNativePG's internal component
+structure.
 
-The Steering Committee oversees the security response process, coordinates
-across subprojects, and ensures coverage when personnel change.
+The Steering Committee oversees the process and ensures coverage when
+personnel change. It does not see embargoed reports unless the Security
+Response Team brings a member in for a specific one.
 
 ### Security Response Team
 
 The **Security Response Team** is the named group that watches the intake
-address, triages what arrives, decides severity and embargo, and routes
-each report to the Component Owners who can fix it. It is a separate
-roster from the Steering Committee, not a role Steering members hold by
-default: being seated on Steering gives no access to embargoed reports.
-At the restructuring it carries over unchanged from the existing
-Maintainers who held this role before, and it is expected to grow as
-contributors outside them take on security work.
+address, triages what arrives, decides severity and embargo, and routes each
+report to the Component Owners who can fix it. It is a separate roster from
+the Steering Committee, not a role Steering members hold by default. At the
+restructuring it carries over unchanged from the existing Maintainers who held
+this role before, and it is expected to grow as contributors outside them take
+on security work.
 
 Steering adds and removes members as ordinary Steering business (lazy
-consensus, falling back to a simple majority per person), via the
-[Delegated Team Membership issue template](.github/ISSUE_TEMPLATE/delegated_team_membership.yml).
-A member is onboarded by being added to the roster in
-[MAINTAINERS.md](MAINTAINERS.md), to the intake address, and to the
-private channel where embargoed reports are discussed (see
-[Communication Channels](subprojects/README.md#communication-channels));
-removal reverses
-all three, and is also the step taken when someone steps back or becomes
+consensus, falling back to a simple majority per person), via the [Delegated
+Team Membership issue
+template](.github/ISSUE_TEMPLATE/delegated_team_membership.yml). A member is
+onboarded by being added to the roster in [MAINTAINERS.md](MAINTAINERS.md), to
+the intake address, and to the private channel where embargoed reports are
+discussed (see [Communication
+Channels](subprojects/README.md#communication-channels)); removal reverses all
+three, and is also the step taken when someone steps back or becomes
 unreachable. Current membership is recorded in
-[MAINTAINERS.md](MAINTAINERS.md)'s Security Response Team section, which
-is the public record; the same people, with the email addresses reports
-reach them at, are listed in
-[SECURITY-INSIGHTS.yml](SECURITY-INSIGHTS.yml) (`project.administrators`
-and `repository.core-team`), and that file must be updated in the same
-pass.
+[MAINTAINERS.md](MAINTAINERS.md)'s Security Response Team section, which is
+the public record; the same people, with the email addresses reports reach
+them at, are listed in [SECURITY-INSIGHTS.yml](SECURITY-INSIGHTS.yml)
+(`project.administrators` and `repository.core-team`), and that file must be
+updated in the same pass.
 
 ## Infrastructure Administration
 
@@ -892,9 +870,9 @@ reviewable configuration instead of undocumented manual changes.
 Steering delegates day-to-day execution of this responsibility to a named
 **Infrastructure Team**: the existing `admins` GitHub team, which holds
 `Admin` on every repository in the organization (`cnpg-infra`'s
-`global_admin_teams`) and access to the sensitive credentials above. It
-is not a ladder rung and not the same body as the Steering Committee,
-even though their membership may overlap.
+`global_admin_teams`) and access to the sensitive credentials above. It is not
+a ladder rung and not the same body as the Steering Committee, even though
+their membership may overlap.
 
 Steering adds or removes Infrastructure Team (`admins`) members via the
 [Delegated Team Membership issue template](.github/ISSUE_TEMPLATE/delegated_team_membership.yml),
@@ -907,62 +885,73 @@ in this document.
 
 ## Voting
 
-Most business in CloudNativePG is conducted by lazy consensus: a proposal is
-considered accepted if no Steering Committee member, Subproject Maintainer,
-or Component Owner with standing over that decision raises an objection
-within a reasonable review window, so everyday decisions don't need an
-explicit vote, only the absence of a block. Periodically, a decision needs
-an explicit vote instead.
+There are three ways a decision is made:
 
-A threshold is measured against everyone eligible to vote, not against the
-votes actually cast, and a proposal carries once support reaches it. Two
-consequences are worth stating rather than leaving to be discovered. A
-simple majority is reached at exactly half, so two in favour out of four
-eligible voters carries. And at ⅔, a committee of three to five members
-needs every eligible member except the abstaining one, which makes a
-committee-route removal for cause unanimity of the members other than the
-person under review. Removal for inactivity uses a simple majority instead.
+| Method | Used for | How it works |
+| :---- | :---- | :---- |
+| **Lazy consensus** | Most business | Accepted if nobody with standing over the decision objects within a reasonable review window |
+| **Per-person vote** | Technical decisions, committee membership, and Steering's day-to-day business | Each eligible person has one vote |
+| **Org-balanced vote** | Decisions that shape the project's structure | Each organization has one vote |
 
-Votes happen in the open: a public GitHub issue or discussion, explicit
-+1/-1 comments from eligible voters, and a final tally posted by whoever
-called the vote. A vote stays open for two weeks by default, closing
-early once the required threshold is unambiguously met so a decision
-isn't held up needlessly once it's already settled. The specific tooling
-used to run a vote (CloudNativePG currently uses
-[gitvote](https://github.com/cncf/gitvote) for some of this, see
-[.gitvote.yml](.gitvote.yml)) is an implementation detail that may change
-without a governance edit; the duration and early-closing behavior above
-are policy, not tied to any one tool, and the process as a whole is what's
-actually required.
+Any Maintainer or Steering Committee member may demand a vote instead of lazy
+consensus.
+
+**Thresholds.** A threshold is measured against everyone eligible to vote, not
+against the votes cast, so not voting has the same effect as voting against.
+
+- **Simple majority** is strictly more than half: 3 out of 4, or 3 out of 5.
+- **⅔ majority** is at least two thirds: 3 out of 4, or 4 out of 5. When a
+  member of a committee of three to five is under review and abstains, all the
+  others must agree.
+
+**Running a vote.** Votes happen in the open, on a public GitHub issue,
+discussion, or pull request, and whoever called the vote posts the final
+tally. A vote stays open for two weeks, closing early once the threshold is
+met, though an amendment stays open for at least one week. These rules are
+policy; the tool used to apply them (currently
+[gitvote](https://github.com/cncf/gitvote), see [.gitvote.yml](.gitvote.yml))
+may change without a governance edit.
+
+**Private discussion.** The Steering Committee or a subproject committee may
+discuss a vote privately, in its private channel or a closed meeting, for
+example for a Maintainer removal or a security matter (see
+[Meetings](#meetings)). The decision and its rationale, redacted where needed,
+are still announced publicly.
 
 ### Organization-level decisions
 
-These are Steering's foundational, constitutional-level decisions, the ones
-that shape the project's structure or Steering's own composition, together
-with the election of its Community Representatives. They use
-**org-balanced voting**: each organization represented among the eligible
-voters casts one vote, regardless of how many individuals it has among
-those voters. If an organization has multiple eligible voters, those
-individuals coordinate internally and cast a single organizational vote;
-if they cannot agree, the organization abstains. As with any abstention, it
-counts as neither for nor against, and since a threshold is measured
-against everyone eligible, it does not count toward the threshold.
-Unaffiliated
-individuals each cast their own vote. The 2-per-organization
-seat cap on Steering limits how skewed its composition can get, but doesn't
-by itself make a per-seat vote balanced: an organization holding 2 seats
-would otherwise cast 2 votes to every other organization's 1. So these
-specific decisions are org-balanced rather than per-seat. Steering's other,
-day-to-day business (see [Subproject-level decisions](#subproject-level-decisions)
-below for the one example that recurs, backstopping a subproject maintainer
-committee) is decided the same way any committee decides routine business:
-lazy consensus, falling back to a plain per-person vote among Steering
-members.
+These decisions shape the project's structure or Steering's own composition.
+The seat cap alone would still give an organization with 2 seats twice the say
+of one with a single seat, so each organization gets one vote instead:
 
-The voting tooling counts individuals, not organizations, so its tally is
-not the result of an org-balanced vote. Whoever called the vote posts the
-organizational tally, listing each organization's vote and any abstention,
-and that is the outcome of record.
+1. Every Steering member states their own position.
+2. If all of an organization's members who voted for or against agree, that is
+   the organization's vote. If they differ, or none did, the organization
+   abstains.
+3. Each member with no organization counts as one of their own.
+4. The threshold is measured against all organizations holding a seat when the
+   vote opens. An abstention therefore has the same effect as a vote against.
+   Vacant seats are not counted.
+
+> **Example:** seven members from four organizations vote on an amendment.
+> Organizations A and C are in favor, B's two members disagree, and D is
+> against. That is 2 out of 4 in favor, below ⅔, so the amendment does not
+> pass, even if 5 of the 7 people supported it.
+
+The voting tool counts people, not organizations, so its result is not final:
+
+- **Early closing:** if the tool closes the vote before the organizational
+  threshold is reached, voting continues by comment until the full two weeks
+  have passed.
+- **Tally:** within 3 days of the vote closing, whoever called it (the author,
+  for a vote opened automatically on a pull request) posts each organization's
+  vote. If they don't, any Steering member may. This tally is the result of
+  record.
+- **Contesting:** any Steering member may contest the tally within 3 days. The
+  members the question doesn't affect then decide by simple majority, per
+  person.
+- **Taking effect:** the decision takes effect, or the pull request is merged,
+  only after those 3 days and once any contest is settled.
 
 | Decision Type | Who Votes | Mechanism |
 | :---- | :---- | :---- |
@@ -970,16 +959,17 @@ and that is the outcome of record.
 | Changes to [CONTRIBUTOR_LADDER.md](CONTRIBUTOR_LADDER.md) | Steering Committee | ⅔ majority, one vote per organization |
 | Adding/removing subprojects | Steering Committee | ⅔ majority, one vote per organization |
 | Number of Community Representative seats (one to three) | Steering Committee | Simple majority, one vote per organization |
-| Steering Committee elections (Community Representative seats) | All CNPG Organization Members, across all subprojects | One vote per organization |
+| Removing a Community Representative for cause | Steering Committee, with the member under review abstaining | ⅔ majority, one vote per organization |
+| Removing an inactive Community Representative, after 30 days' notice | Steering Committee, with the member under review abstaining | Simple majority, one vote per organization |
+| Electing Community Representatives | All CNPG Organization Members, across all subprojects | Ranked choice, one ballot per organization (see [Community Representative Election Process](#community-representative-election-process)) |
+
+Everything else Steering decides is per person, not org-balanced:
+
+| Decision Type | Who Votes | Mechanism |
+| :---- | :---- | :---- |
 | Infrastructure Team and Security Response Team membership | Steering Committee | Lazy consensus, falling back to simple majority per person |
 | Adding a member to a committee in caretaker mode (below three members) | Steering Committee | Simple majority, per person |
 | Everything else Steering owns (see [Steering Committee Duties](#steering-committee-duties)) | Steering Committee | Lazy consensus, falling back to simple majority per person |
-
-The other kind of Steering seat, one per subproject, isn't filled by an
-org-balanced vote at all: each subproject's own maintainer committee
-selects its representative internally, simple majority, per person, within
-the organizational cap (see
-[Changes in Steering Committee composition](#changes-in-steering-committee-composition)).
 
 ### Subproject-level decisions
 
@@ -993,6 +983,7 @@ their employers make (see [Project Structure](#project-structure)).
 | Removing a subproject maintainer committee member for cause (committee route) | That committee, with the member under review abstaining | ⅔ majority, per person |
 | Removing an inactive subproject maintainer committee member, after 30 days' notice (committee route) | That committee, with the member under review abstaining | Simple majority, per person |
 | Removing a subproject maintainer committee member (Steering backstop) | Steering Committee | Simple majority, per person |
+| Selecting or replacing the subproject's Steering representative | That subproject's committee | Simple majority, per person, within the [organizational cap](#organizational-cap-enforcement) |
 | Accepting a new component into the subproject | That subproject's committee | Simple majority, per person |
 | Confirming an Experimental component has reached full status | That subproject's committee | Simple majority, per person |
 | Archiving a component | That subproject's committee | Simple majority, per person |
@@ -1001,12 +992,3 @@ Repository-level decisions follow the same per-person principle, one level
 further down; see [Contributors, Reviewers and Component Owners](#contributors-reviewers-and-component-owners)
 above, and [CONTRIBUTOR_LADDER.md's At a Glance table](CONTRIBUTOR_LADDER.md#at-a-glance)
 for the full breakdown.
-
-At the discretion of the Steering Committee or a subproject committee, the
-deliberation behind a vote may happen privately, for example on
-[the private security intake address](mailto:security@cloudnative-pg.io) or
-during a closed meeting, for a Maintainer removal or a security matter (see
-[Meetings](#meetings)). Privacy applies to the discussion, not the outcome:
-the final decision and its rationale, redacted for privacy where needed, are
-still announced publicly, consistent with CloudNativePG's commitment to
-openness. Any Maintainer may demand a vote be taken.

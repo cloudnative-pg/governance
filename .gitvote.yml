@@ -36,19 +36,19 @@
 # Example: a ⅔ amendment vote on a seven-member Steering Committee.
 # GitVote reports 5 of 7 in favor, 71%, above its bar. By organization:
 #
-#   EDB (2 members)  both in favor           -> for
-#   Org B (2)        one for, one against    -> cannot agree, abstains
-#   Org C (2)        both in favor           -> for
-#   Org D (1)        against                 -> against
+#   Org A (2 members)  both in favor           -> for
+#   Org B (2)          one for, one against    -> cannot agree, abstains
+#   Org C (2)          both in favor           -> for
+#   Org D (1)          against                 -> against
 #
-# The tally posted on the PR reads: "EDB: for. Org B: abstain. Org C: for.
+# The tally posted on the PR reads: "Org A: for. Org B: abstain. Org C: for.
 # Org D: against. 2 of 4 organizations in favor, below ⅔, not passed."
 # The PR must not be merged despite GitVote's 71%.
 #
-# Those two files are amended by pull request, so the vote runs on the
-# PR itself and is opened automatically here: the diff is the proposal,
-# and a governance change can't be merged without a vote having been
-# called on it. Every other decision in GOVERNANCE.md is raised as an
+# Those files, and BOOTSTRAP.md, are amended by pull request, so the
+# vote runs on the PR itself and is opened automatically here: the diff
+# is the proposal, and a governance change can't be merged without a
+# vote having been called on it. Every other decision in GOVERNANCE.md is raised as an
 # issue instead, from one of the templates in .github/ISSUE_TEMPLATE,
 # and the vote is called there by hand.
 #
@@ -61,6 +61,8 @@ automation:
   rules:
     - patterns:
         - "GOVERNANCE.md"
+        # Part of GOVERNANCE.md until the first Steering Committee is seated.
+        - "BOOTSTRAP.md"
         - "CONTRIBUTOR_LADDER.md"
       profile: governance
 
@@ -258,7 +260,8 @@ profiles:
   # the automation block at the top of this file) and adding or removing
   # a subproject, which carries the same bar because each subproject holds
   # a seat on the Steering Committee: it changes Steering's own
-  # composition, not just the repository listing. Both are org-balanced in
+  # composition, not just the repository listing. It also covers removing
+  # a Community Representative for cause. All of these are org-balanced in
   # GOVERNANCE.md, so this profile's percentage is a per-person signal and
   # the posted organizational tally decides. A MAINTAINERS.md
   # roster change is not on this list; it records a decision already
