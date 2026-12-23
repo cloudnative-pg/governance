@@ -517,7 +517,8 @@ maintainer committees for:
 committee selects its representative from among its own members, by simple
 majority, per person, in a public issue in this repository. It does so before
 nominations open for the annual election that precedes the end of the term, so
-that the election knows how many seats each organization already holds. A
+that the election knows how many seats each organization already holds, or at
+least 60 days before the end of the term if no election is held that year. A
 committee in caretaker mode still makes this selection itself, with whatever
 members it has; Steering never makes it on a committee's behalf.
 
