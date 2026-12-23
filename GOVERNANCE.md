@@ -678,11 +678,12 @@ expulsion is ratified by the Steering Committee in closed session before
 it takes effect.
 
 **Where that is not appropriate.** If a report concerns a member of the
-Steering Committee, or the reporter would rather it not be read by anyone
-in CloudNativePG's leadership, it goes to the CNCF Code of Conduct
-Committee instead, whose decision the project applies. Steering does not
-review a report about one of its own members, and does not need to be told
-that a report has been made to the CNCF.
+Steering Committee, or the reporter would rather it not be read by anyone in
+CloudNativePG's leadership, it goes to the CNCF Code of Conduct Committee
+instead, whose decision the project applies. The project treats every such
+report as transferred to that committee, so it is not returned to Steering for
+lack of jurisdiction. Steering does not review a report about one of its own
+members, and does not need to be told that a report has been made to the CNCF.
 
 **CNCF obligations.** In handling reports, the Steering Committee follows the
 [CNCF Jurisdiction
@@ -691,7 +692,8 @@ which sets out when a report must be transferred to the CNCF Code of Conduct
 Committee, and requires that committee to be notified of every report and its
 outcome. Linux Foundation legal counsel is consulted before anyone is
 suspended or banned for more than two months, or publicly named as accused of
-a violation, including in a removal issue.
+a violation, including in a removal issue, and whenever one of the legal risk
+factors listed in the policy is present.
 
 **Where this is heading.** Handling reports inside Steering is workable while
 the project's leadership is small, but it is not the arrangement this project

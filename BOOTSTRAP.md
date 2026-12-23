@@ -7,8 +7,9 @@ Committee](GOVERNANCE.md#steering-committee) that no organization can control.
 It is used once. Until the first Committee is seated, it is part of
 [GOVERNANCE.md](GOVERNANCE.md) and is amended the same way. After that only
 the first terms and the anniversaries in the [Timeline](#timeline) still
-apply. Once they have passed, it is kept as a record for the project and for
-others facing the same transition.
+apply, and a change to them is still an amendment to GOVERNANCE.md. Once they
+have passed, it is kept as a record for the project and for others facing the
+same transition.
 
 ## The problem
 
