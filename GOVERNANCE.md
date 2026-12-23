@@ -530,12 +530,13 @@ issue in this repository, with the date it takes effect. The seat is vacant
 from that date, and whoever fills it serves the rest of the term.
 
 **Removing a Community Representative.** Steering may remove a Community
-Representative by ⅔ majority, one vote per organization, for a Code of Conduct
-violation or for failing to carry out the role. If they have been
-[inactive](CONTRIBUTOR_LADDER.md#inactivity) and do not respond within 30 days
-of a public notice, a simple majority, one vote per organization, is enough.
-The member under review abstains. The vacancy is filled as described in
-[Community Representative Election
+Representative by ⅔ majority, one vote per organization, for failing to carry
+out the role. If they have been [inactive](CONTRIBUTOR_LADDER.md#inactivity)
+and do not respond within 30 days of a public notice, a simple majority, one
+vote per organization, is enough. The member under review abstains. A Code of
+Conduct report about them goes to the CNCF Code of Conduct Committee, whose
+decision the project applies (see [Code of Conduct](#code-of-conduct)). The
+vacancy is filled as described in [Community Representative Election
 Process](#community-representative-election-process).
 
 #### Community Representative Election Process
