@@ -576,8 +576,9 @@ seat is due to be filled.
   completion, on an open ranked-choice tool such as
   [CIVS](https://civs1.civs.us/). The highest-ranked candidates fill the open
   seats, subject to the [organizational cap](#organizational-cap-enforcement),
-  and take office on the anniversary. A tie is broken by a public draw run by
-  the Election Officers.
+  and take office on the anniversary. If the seats end at different times, the
+  higher-ranked candidates take the longer terms. A tie is broken by a public
+  draw run by the Election Officers.
 - **Unfilled seats:** if there are fewer eligible candidates than open seats,
   a special election is held for the rest. Outgoing holders continue in those
   seats meanwhile; if there are more of them than unfilled seats, a public
