@@ -615,7 +615,8 @@ organization's implicit majority.
   above, open to any eligible candidate. It does not count toward the one to
   three Community Representative seats. The elected holder serves until the
   first anniversary at least one year after taking office; the seat then
-  returns to the committee.
+  returns to the committee. Until then the committee cannot replace them, and
+  they are removed and succeeded like a Community Representative.
 - **On an affiliation change** (an acquisition, a merger, or a member changing
   employer): if an organization now holds more than 2 seats, enough of its
   members resign to restore the cap within 30 days of the change. If they have
