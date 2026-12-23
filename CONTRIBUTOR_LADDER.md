@@ -203,11 +203,10 @@ Committee**, and that is who
 [`.project`](https://github.com/cloudnative-pg/.project)'s
 `maintainers.yaml` and the foundation's own
 [`project-maintainers.csv`](https://github.com/cncf/foundation/blob/main/project-maintainers.csv)
-record. `maintainers.yaml` carries them under a single
-`project-maintainers` team today, one entry per committee once this
-document is ratified. Component Owners hold an LFID and appear in their component's
-`COMPONENT_OWNERS.md`, but are not listed there: their authority is over
-one repository, not the project. See the foundation's
+record. `maintainers.yaml` carries a `project-maintainers` team and one
+team per subproject committee. Component Owners hold an LFID and appear in
+their component's `COMPONENT_OWNERS.md`, but are not listed there: their
+authority is over one repository, not the project. See the foundation's
 [new maintainer guidance](https://github.com/cncf/foundation/blob/main/.github/pull_request_template.md)
 for what that listing involves.
 

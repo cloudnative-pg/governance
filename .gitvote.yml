@@ -49,9 +49,9 @@
 # Those files, and BOOTSTRAP.md, are amended by pull request, so the
 # vote runs on the PR itself and is opened automatically here: the diff
 # is the proposal, and a governance change can't be merged without a
-# vote having been called on it. Every other decision in GOVERNANCE.md is raised as an
-# issue instead, from one of the templates in .github/ISSUE_TEMPLATE,
-# and the vote is called there by hand.
+# vote having been called on it. Every other decision in GOVERNANCE.md
+# is raised as an issue instead, and the vote is called there by hand;
+# .github/ISSUE_TEMPLATE has templates for some of them.
 #
 # Deliberately not listed below: MAINTAINERS.md (a roster change records
 # a decision already taken by the relevant committee, at that
@@ -254,7 +254,10 @@ profiles:
   # consensus falling back to simple majority, see GOVERNANCE.md's
   # Voting section) doesn't need its own profile; the `default` profile
   # above already has pass_threshold: 50.01 and allowed_voters.teams:
-  # [steering-committee], invoked with plain `/vote`.
+  # [steering-committee], invoked with plain `/vote`. Two org-balanced
+  # decisions use it too, with the posted organizational tally deciding:
+  # the number of Community Representative seats, and removing an
+  # inactive Community Representative.
   #
   # The `governance` profile above is the ⅔ bar. It covers amending
   # GOVERNANCE.md or CONTRIBUTOR_LADDER.md (opened automatically, see
@@ -271,10 +274,12 @@ profiles:
   # Per-subproject profiles
   #
   # Simple majority, per person, of that subproject's own maintainer
-  # committee team. Covers both a new-component proposal (see GOVERNANCE.md's
-  # Proposing a New Component section) and adding a subproject maintainer
+  # committee team. Covers a new-component proposal (see GOVERNANCE.md's
+  # Proposing a New Component section), adding a subproject maintainer
   # committee member (see GOVERNANCE.md's Changes in subproject maintainer
-  # committee membership section); both use this same rule.
+  # committee membership section), and selecting or replacing the
+  # subproject's Steering representative (see GOVERNANCE.md's Changes in
+  # Steering Committee composition section); all use this same rule.
   core:
     duration: 2w
     pass_threshold: 50.01
