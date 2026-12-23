@@ -396,7 +396,7 @@ above, at simple majority here too.
 
 ### GitHub Teams and Communication Channels
 
-Team membership on GitHub is only visible to other members of the
+Team membership on GitHub is only visible to other members of the GitHub
 organization, never to the public, regardless of a team's "Visible" or
 "Secret" setting; the same is true of private Slack channels. That makes
 neither one suitable as the document of record for who holds authority:
@@ -609,12 +609,12 @@ organization's implicit majority.
 - **When a committee makes no permissible selection:** if every member of a
   committee would breach the cap or already holds another seat, or if the
   committee has not selected anyone within 60 days of the seat falling due
-  (its term ending, its holder leaving, or a new subproject's seat being
-  added), the seat is filled by an election under the rules above, open to any
-  eligible candidate. It does not count toward the one to three Community
-  Representative seats. The elected holder serves until the first anniversary
-  at least one year after taking office; the seat then returns to the
-  committee.
+  (its term ending, its holder leaving, or a new subproject's committee
+  reaching three members), the seat is filled by an election under the rules
+  above, open to any eligible candidate. It does not count toward the one to
+  three Community Representative seats. The elected holder serves until the
+  first anniversary at least one year after taking office; the seat then
+  returns to the committee.
 - **On an affiliation change** (an acquisition, a merger, or a member changing
   employer): if an organization now holds more than 2 seats, enough of its
   members resign to restore the cap within 30 days of the change. If they have
@@ -780,8 +780,8 @@ the subproject committee's backstop role; not repeated here.
 ## Meetings
 
 Meeting cadence, format, and joining details for the community, the Steering
-Committee, and each subproject are published on the organization page (see
-the [CloudNativePG GitHub organization profile](https://github.com/cloudnative-pg)),
+Committee, and each subproject are published on the
+[CloudNativePG GitHub organization profile](https://github.com/cloudnative-pg),
 not fixed here, so they can evolve without a governance edit. The Steering
 Committee's own regular meeting is open to all contributors, with minutes
 published for the community; each subproject maintainer committee holds
@@ -869,7 +869,7 @@ reviewable configuration instead of undocumented manual changes.
 
 Steering delegates day-to-day execution of this responsibility to a named
 **Infrastructure Team**: the existing `admins` GitHub team, which holds
-`Admin` on every repository in the organization (`cnpg-infra`'s
+`Admin` on every repository in the GitHub organization (`cnpg-infra`'s
 `global_admin_teams`) and access to the sensitive credentials above. It is not
 a ladder rung and not the same body as the Steering Committee, even though
 their membership may overlap.
@@ -921,6 +921,9 @@ are still announced publicly.
 ### Organization-level decisions
 
 These decisions shape the project's structure or Steering's own composition.
+The rules below apply to votes opened after the first Committee is seated;
+until then, Steering decides per person (see
+[BOOTSTRAP.md](BOOTSTRAP.md#decisions-until-the-committee-is-seated)).
 The seat cap alone would still give an organization with 2 seats twice the say
 of one with a single seat, so each organization gets one vote instead:
 
@@ -947,9 +950,9 @@ The voting tool counts people, not organizations, so its result is not final:
   for a vote opened automatically on a pull request) posts each organization's
   vote. If they don't, any Steering member may. This tally is the result of
   record.
-- **Contesting:** any Steering member may contest the tally within 3 days. The
-  members the question doesn't affect then decide by simple majority, per
-  person.
+- **Contesting:** any Steering member may contest the tally within 3 days of
+  its being posted. The members the question doesn't affect then decide by
+  simple majority, per person.
 - **Taking effect:** the decision takes effect, or the pull request is merged,
   only after those 3 days and once any contest is settled.
 

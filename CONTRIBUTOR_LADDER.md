@@ -146,7 +146,7 @@ trusted to review the repository on request.
 - Privileges: `Write` on that one repository; listed in its
   `COMPONENT_OWNERS.md` under Reviewers; named on any paths they were given
   in `CODEOWNERS`; eligible to be proposed for Component Owner.
-- Not conferred: organization membership, or
+- Not conferred: GitHub organization membership, or
   [CNPG Organization Member](#cnpg-organization-member) status. `Write` is
   granted on that repository alone and can be held as a direct
   collaborator; someone already a member for other reasons keeps that.
@@ -329,11 +329,11 @@ current committee rosters.
 The rungs above are a merit climb: more contribution and trust earn more
 access. Steering Committee membership doesn't work that way, so it isn't
 listed as a rung here. A seat is filled by a subproject maintainer committee
-*selecting* its representative, or by an org-wide election for the Community
-Representative seats (see [GOVERNANCE.md's Steering Committee
-section](GOVERNANCE.md#steering-committee)). It's a representative function,
-not something an individual climbs to by accumulating enough Subproject
-Maintainer-level contribution.
+*selecting* its representative, or by an election among all CNPG Organization
+Members for the Community Representative seats (see [GOVERNANCE.md's Steering
+Committee section](GOVERNANCE.md#steering-committee)). It's a representative
+function, not something an individual climbs to by accumulating enough
+Subproject Maintainer-level contribution.
 
 - Requirements: an established Subproject Maintainer, for a subproject's
   representative seat; for a Community Representative seat, anyone endorsed by
@@ -378,7 +378,7 @@ recorded, so GitHub access and the public record match the decision.
 | Tier | Recorded in |
 | --- | --- |
 | Contributor | That repository's `CONTRIBUTORS.md`, generated from [`cnpg-infra`](https://github.com/cloudnative-pg/cnpg-infra)'s `repo-tiers.yaml` (`contributors:`) |
-| Reviewer | That repository's `COMPONENT_OWNERS.md` under Reviewers, and a `Write` grant on that repository alone, held directly rather than through a team, since the rung implies no organization membership. Both come from one entry in [`cnpg-infra`](https://github.com/cloudnative-pg/cnpg-infra)'s `repo-tiers.yaml` (`reviewers:`); any paths naming them in its `CODEOWNERS` are optional |
+| Reviewer | That repository's `COMPONENT_OWNERS.md` under Reviewers, and a `Write` grant on that repository alone, held directly rather than through a team, since the rung implies no GitHub organization membership. Both come from one entry in [`cnpg-infra`](https://github.com/cloudnative-pg/cnpg-infra)'s `repo-tiers.yaml` (`reviewers:`); any paths naming them in its `CODEOWNERS` are optional |
 | Component Owner | That repository's `COMPONENT_OWNERS.md`, and its `<repo>-owners` GitHub team membership (see [subprojects/README.md's GitHub Teams section](subprojects/README.md#github-teams)); both are generated from one entry in [`cnpg-infra`](https://github.com/cloudnative-pg/cnpg-infra)'s `repo-tiers.yaml`, so recording the vote there does both |
 | Subproject Maintainer | [MAINTAINERS.md](MAINTAINERS.md) committee roster; the committee's GitHub team membership (see [GitHub Teams](GOVERNANCE.md#github-teams-and-communication-channels)) |
 | Steering Committee | [MAINTAINERS.md](MAINTAINERS.md) Steering Committee table; `steering-committee` GitHub team membership |

@@ -31,7 +31,8 @@
 # vote opened here is the venue and the per-person signal; the
 # organizational tally that decides it is posted by whoever called the
 # vote, and it, not this tool's percentage, is what must pass before
-# the PR is merged.
+# the PR is merged. A vote opened before the first Steering Committee is
+# seated is per person, so GitVote's result stands (see BOOTSTRAP.md).
 #
 # Example: a ⅔ amendment vote on a seven-member Steering Committee.
 # GitVote reports 5 of 7 in favor, 71%, above its bar. By organization:

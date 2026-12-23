@@ -23,7 +23,7 @@ The target rules cannot start themselves:
 ## The approach
 
 The existing Maintainers make one selection, within the same organizational
-cap that applies afterwards. Two of them stay for a single year, for
+cap that applies afterwards. Two of them take a first term of one year, for
 continuity. Every other seat goes to someone from another organization from
 the first day.
 

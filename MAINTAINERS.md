@@ -148,7 +148,8 @@ outside this file entirely: they are administered directly by the Steering
 Committee, not by a subproject maintainer committee.
 
 Every Organization cell above states the employer on that person's registered
-Linux Foundation ID (LFID). Everyone listed holds one. A change of employer is
+Linux Foundation ID (LFID). Everyone listed holds one; `.project`'s
+`maintainers.yaml` does not record employers yet. A change of employer is
 updated here within 30 days, per [CONTRIBUTOR_LADDER.md's Recording a Role
 Change](CONTRIBUTOR_LADDER.md#recording-a-role-change); "Independent" is
 written out in full for someone with no employer tied to their contribution,
