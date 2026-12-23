@@ -60,8 +60,8 @@ from other organizations.
 | Second anniversary | The other four seats are filled by the normal process |
 
 Three and four seats therefore come up in alternate years. Steering may change
-the number of Community Representative seats before any annual election,
-including the first.
+the number of Community Representative seats before nominations open for any
+annual election, including the first.
 
 If the 90 days are missed, the current Steering Committee stays in office and
 publicly posts the reason and a new date.
