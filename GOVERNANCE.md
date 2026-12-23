@@ -684,6 +684,15 @@ Committee instead, whose decision the project applies. Steering does not
 review a report about one of its own members, and does not need to be told
 that a report has been made to the CNCF.
 
+**CNCF obligations.** In handling reports, the Steering Committee follows the
+[CNCF Jurisdiction
+Policy](https://github.com/cncf/foundation/blob/main/code-of-conduct/coc-committee-jurisdiction-policy.md),
+which sets out when a report must be transferred to the CNCF Code of Conduct
+Committee, and requires that committee to be notified of every report and its
+outcome. Linux Foundation legal counsel is consulted before anyone is
+suspended or banned for more than two months, or publicly named as accused of
+a violation, including in a removal issue.
+
 **Where this is heading.** Handling reports inside Steering is workable while
 the project's leadership is small, but it is not the arrangement this project
 wants: the reviewer and the governing body should not be the same people. The

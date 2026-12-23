@@ -33,6 +33,10 @@ body:
         `/vote-supply-chain`, `/vote-community-ecosystem` or
         `/vote-extensibility`), and only once the 30 days have passed.
         The abstention request and Steering backstop work as above.
+
+        For a **Code of Conduct violation**, do not open this issue until
+        Linux Foundation legal counsel has been consulted: the issue is
+        public and names the person.
   - type: dropdown
     id: subproject
     attributes:
